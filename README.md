@@ -20,7 +20,7 @@ Atualmente estou estudando desenvolvimento de software com foco em Java, banco d
 
 Sistema desktop desenvolvido em Java com Swing, JDBC e MySQL, criado como projeto acadêmico para gerenciamento de descartes, doações e usuários.
 
-Repositório: https://github.com/kygtdoido/Descarte-Consciente
+Repositório: https://github.com/kevynsouza/Descarte-Consciente
 
 ## Objetivo profissional
 
